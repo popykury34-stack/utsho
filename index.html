@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>সুরের আড্ডা | Surer Adda - কাস্টম মৌলিক গান অর্ডার প্ল্যাটফর্ম</title>
+  <meta name="description" content="সুরের আড্ডা (Surer Adda) - আপনার পছন্দমতো কথা ও সুরে কাস্টম গান অর্ডার করুন এবং শুনুন। সহজ বিকাশ পেমেন্ট ও দ্রুত ডেলিভারি।" />
+  <meta name="keywords" content="সুরের আড্ডা, Surer Adda, কাস্টম গান, বাংলা গান অর্ডার, Custom Song Bangladesh, bKash Song Order" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background-color: #09090f;
+      color: #f4f4f8;
+    }
+    .bkash-pink {
+      background-color: #E2136E;
+    }
+    .bkash-pink-hover:hover {
+      background-color: #c20e5d;
+    }
+    .glass-card {
+      background: rgba(24, 24, 34, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Trust Banner -->
+  <div class="bg-gradient-to-r from-emerald-900/90 via-teal-800/90 to-emerald-900/90 border-b border-emerald-500/30 text-center py-2.5 px-4 text-xs sm:text-sm font-medium text-emerald-100">
+    🛡️ ১০০% বিশ্বস্ত ও নির্ভরযোগ্য প্রতিষ্ঠান — আপনার আস্থাই আমাদের অঙ্গীকার | নিরাপদ বিকাশ পেমেন্ট ও নির্দিষ্ট সময়ে নিশ্চিত ডেলিভারি
+  </div>
+
+  <!-- Delivery Notice -->
+  <div class="bg-pink-950/70 border-b border-pink-500/20 text-center py-2 px-4 text-xs sm:text-sm text-pink-200">
+    ⚡ অর্ডার করার <strong>৪ থেকে ৩৫ মিনিটের মধ্যে</strong> গান ডেলিভারি দেওয়া হবে। রাত ১২:০০টার পর অর্ডার করলে পরের দিন সকাল ১০:০০টার মধ্যে পেয়ে যাবেন।
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 glass-card border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-pink-600 to-amber-500 flex items-center justify-center text-white font-bold text-xl shadow-lg">
+          🎵
+        </div>
+        <div>
+          <h1 class="text-xl sm:text-2xl font-bold bg-gradient-to-r from-white via-pink-200 to-amber-300 bg-clip-text text-transparent">
+            সুরের আড্ডা
+          </h1>
+          <p class="text-[11px] text-zinc-400">Surer Adda • কাস্টম মিউজিক স্টুডিও</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm text-zinc-300">
+        <a href="#songs" class="hover:text-pink-400 transition">রিলিজকৃত গান</a>
+        <a href="#order" class="hover:text-pink-400 transition">গান অর্ডার করুন</a>
+        <a href="#pricing" class="hover:text-pink-400 transition">প্যাকেজসমূহ</a>
+      </nav>
+
+      <button onclick="openAdminLogin()" class="px-3.5 py-2 rounded-xl bg-amber-500/15 border border-amber-400/50 text-amber-300 hover:bg-amber-500/25 text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 shadow">
+        <span>🔐</span>
+        <span>অ্যাডমিন নেটওয়ার্ক</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative py-12 sm:py-16 px-4 text-center overflow-hidden">
+    <div class="max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-amber-300 mb-5">
+        <span>⭐</span>
+        <span>হাজারো শ্রোতার পছন্দের বিশ্বস্ত কাস্টম সং প্ল্যাটফর্ম</span>
+      </div>
+      <h2 class="text-3xl sm:text-5xl font-bold leading-tight mb-4">
+        আপনার মনের কথায় তৈরি হোক <span class="text-pink-500">নিজের মৌলিক গান</span>
+      </h2>
+      <p class="text-zinc-300 text-sm sm:text-base max-w-2xl mx-auto mb-8">
+        প্রিয়জনের জন্মদিন, ভালোবাসার মানুষের জন্য রোমান্টিক গান, কিংবা ব্যবসার বিজ্ঞাপনের জন্য আপনার পছন্দমতো কথা ও সুরে গান অর্ডার করুন সহজেই বিকাশে।
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-3 mb-10">
+        <a href="#order" class="px-6 py-3 rounded-xl bkash-pink bkash-pink-hover text-white font-semibold shadow-lg shadow-pink-600/30 transition">
+          এখনই গান অর্ডার করুন
+        </a>
+        <a href="#songs" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold border border-white/10 transition">
+          নমুনা গান শুনুন
+        </a>
+      </div>
+
+      <!-- Trust Badges -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-left max-w-3xl mx-auto">
+        <div class="glass-card p-3.5 rounded-xl flex items-center gap-3">
+          <span class="text-2xl">⚡</span>
+          <div>
+            <p class="text-sm font-semibold text-white">সুপার ফাস্ট ডেলিভারি</p>
+            <p class="text-xs text-zinc-400">৪ থেকে ৩৫ মিনিটের মধ্যে ডেলিভারি</p>
+          </div>
+        </div>
+        <div class="glass-card p-3.5 rounded-xl flex items-center gap-3">
+          <span class="text-2xl">🔒</span>
+          <div>
+            <p class="text-sm font-semibold text-white">১০০% নিরাপদ লেনদেন</p>
+            <p class="text-xs text-zinc-400">সরাসরি পার্সোনাল বিকাশ পেমেন্ট</p>
+          </div>
+        </div>
+        <div class="glass-card p-3.5 rounded-xl flex items-center gap-3">
+          <span class="text-2xl">🎧</span>
+          <div>
+            <p class="text-sm font-semibold text-white">এইচডি স্টুডিও কোয়ালিটি</p>
+            <p class="text-xs text-zinc-400">সরাসরি হোয়াটসঅ্যাপে MP3 ডেলিভারি</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Released Songs Section -->
+  <section id="songs" class="py-10 px-4 max-w-6xl mx-auto w-full">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+      <div>
+        <h3 class="text-2xl font-bold text-white">🎶 আমাদের রিলিজকৃত গানসমূহ</h3>
+        <p class="text-xs sm:text-sm text-zinc-400">সুরের আড্ডা স্টুডিও থেকে তৈরি কিছু নমুনা ও প্রকাশিত গান শুনুন</p>
+      </div>
+      <div class="flex flex-wrap gap-2" id="categoryFilters">
+        <button onclick="filterSongs('all')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-pink-600 text-white">সব গান</button>
+        <button onclick="filterSongs('সাধারণ গান')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white/10 text-zinc-300 hover:bg-white/15">সাধারণ গান</button>
+        <button onclick="filterSongs('রোমান্টিক গান')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white/10 text-zinc-300 hover:bg-white/15">রোমান্টিক গান</button>
+        <button onclick="filterSongs('জন্মদিনের গান')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white/10 text-zinc-300 hover:bg-white/15">জন্মদিনের গান</button>
+        <button onclick="filterSongs('সিঙ্গেল প্রেমের গান ও অন্যান্য')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white/10 text-zinc-300 hover:bg-white/15">সিঙ্গেল প্রেম ও অন্যান্য</button>
+      </div>
+    </div>
+
+    <div id="songsList" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+  </section>
+
+  <!-- Pricing Overview -->
+  <section id="pricing" class="py-10 px-4 max-w-6xl mx-auto w-full">
+    <h3 class="text-2xl font-bold text-center mb-2">💎 সাশ্রয়ী গানের প্যাকেজসমূহ</h3>
+    <p class="text-center text-zinc-400 text-sm mb-8">আপনার পছন্দ অনুযায়ী ক্যাটাগরি বেছে নিয়ে অর্ডার করুন</p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="glass-card p-5 rounded-2xl border border-white/10 flex flex-col justify-between">
+        <div>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-zinc-800 text-zinc-300">বেসিক</span>
+          <h4 class="text-lg font-bold mt-3">সব / সাধারণ গান</h4>
+          <p class="text-3xl font-bold text-pink-400 my-2">৳১০০</p>
+          <p class="text-xs text-zinc-400">যেকোনো সাধারণ বিষয়ের ওপর কাস্টম কথা ও সুরে গান।</p>
+        </div>
+        <button onclick="selectPackage('সাধারণ গান', 100)" class="mt-5 w-full py-2 rounded-xl bg-white/10 hover:bg-pink-600 text-sm font-semibold transition">সিলেক্ট করুন</button>
+      </div>
+
+      <div class="glass-card p-5 rounded-2xl border border-pink-500/40 flex flex-col justify-between">
+        <div>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-pink-600/20 text-pink-300">জনপ্রিয়</span>
+          <h4 class="text-lg font-bold mt-3">রোমান্টিক গান</h4>
+          <p class="text-3xl font-bold text-pink-400 my-2">৳১৫০</p>
+          <p class="text-xs text-zinc-400">প্রিয়জনের নাম ও ভালোবাসার গল্প দিয়ে তৈরি রোমান্টিক গান।</p>
+        </div>
+        <button onclick="selectPackage('রোমান্টিক গান', 150)" class="mt-5 w-full py-2 rounded-xl bg-pink-600 hover:bg-pink-700 text-sm font-semibold transition">সিলেক্ট করুন</button>
+      </div>
+
+      <div class="glass-card p-5 rounded-2xl border border-amber-500/40 flex flex-col justify-between">
+        <div>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300">স্পেশাল</span>
+          <h4 class="text-lg font-bold mt-3">জন্মদিনের গান</h4>
+          <p class="text-3xl font-bold text-amber-400 my-2">৳২০০</p>
+          <p class="text-xs text-zinc-400">জন্মদিনের শুভেচ্ছা, নাম ও বিশেষ মুহূর্ত নিয়ে তৈরি গান।</p>
+        </div>
+        <button onclick="selectPackage('জন্মদিনের গান', 200)" class="mt-5 w-full py-2 rounded-xl bg-white/10 hover:bg-amber-600 text-sm font-semibold transition">সিলেক্ট করুন</button>
+      </div>
+
+      <div class="glass-card p-5 rounded-2xl border border-purple-500/40 flex flex-col justify-between">
+        <div>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-purple-500/20 text-purple-300">প্রিমিয়াম</span>
+          <h4 class="text-lg font-bold mt-3">সিঙ্গেল প্রেম ও অন্যান্য</h4>
+          <p class="text-3xl font-bold text-purple-400 my-2">৳২৩০</p>
+          <p class="text-xs text-zinc-400">গভীর আবেগী সিঙ্গেল প্রেমের গান, বিরহ বা বিশেষ কাস্টম গান।</p>
+        </div>
+        <button onclick="selectPackage('সিঙ্গেল প্রেমের গান ও অন্যান্য', 230)" class="mt-5 w-full py-2 rounded-xl bg-white/10 hover:bg-purple-600 text-sm font-semibold transition">সিলেক্ট করুন</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Section & bKash Payment -->
+  <section id="order" class="py-12 px-4 max-w-6xl mx-auto w-full">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- Order Form -->
+      <div class="lg:col-span-7 glass-card p-6 sm:p-8 rounded-2xl">
+        <h3 class="text-2xl font-bold mb-1">📝 পছন্দমতো গান অর্ডার করুন</h3>
+        <p class="text-xs sm:text-sm text-zinc-400 mb-6">নিচের তথ্যগুলো পূরণ করে বিকাশ TrxID দিয়ে অর্ডার কনফার্ম করুন</p>
+
+        <form id="orderForm" onsubmit="submitOrder(event)" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">আপনার নাম *</label>
+              <input type="text" id="custName" required placeholder="যেমন: তানভীর আহমেদ" class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm focus:outline-none focus:border-pink-500" />
+            </div>
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">আপনার WhatsApp নম্বর (গান পাঠানোর জন্য) *</label>
+              <input type="tel" id="custWhatsapp" required placeholder="01XXXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm focus:outline-none focus:border-pink-500" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">গানের ক্যাটাগরি ও মূল্য *</label>
+              <select id="songCategory" onchange="updatePriceDisplay()" class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm focus:outline-none focus:border-pink-500">
+                <option value="সাধারণ গান" data-price="100">সব / সাধারণ গান — ৳১০০</option>
+                <option value="রোমান্টিক গান" data-price="150">রোমান্টিক গান — ৳১৫০</option>
+                <option value="জন্মদিনের গান" data-price="200">জন্মদিনের গান — ৳২০০</option>
+                <option value="সিঙ্গেল প্রেমের গান ও অন্যান্য" data-price="230">সিঙ্গেল প্রেমের গান ও অন্যান্য — ৳২৩০</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">কণ্ঠ নির্বাচন করুন *</label>
+              <select id="voiceType" class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm focus:outline-none focus:border-pink-500">
+                <option value="ছেলে কণ্ঠ (Male)">ছেলে কণ্ঠ (Male)</option>
+                <option value="মেয়ে কণ্ঠ (Female)">মেয়ে কণ্ঠ (Female)</option>
+                <option value="ডুয়েট (ছেলে ও মেয়ে)">ডুয়েট (ছেলে ও মেয়ে)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs text-zinc-300 mb-1">গানের বিস্তারিত (কার নাম থাকবে, কী গল্প বা কথা যোগ করতে চান) *</label>
+            <textarea id="songDetails" rows="3" required placeholder="যেমন: আমার প্রিয়জন 'সাদিয়া'-র জন্মদিনের জন্য একটি রোমান্টিক গান চাই..." class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm focus:outline-none focus:border-pink-500"></textarea>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-white/10">
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">যে বিকাশ নম্বর থেকে টাকা পাঠিয়েছেন *</label>
+              <input type="tel" id="senderBkash" required placeholder="01XXXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm focus:outline-none focus:border-pink-500" />
+            </div>
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">বিকাশ Transaction ID (TrxID) *</label>
+              <input type="text" id="bkashTrx" required placeholder="যেমন: BHC789XYZ2" class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm uppercase focus:outline-none focus:border-pink-500" />
+            </div>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 rounded-xl bkash-pink bkash-pink-hover text-white font-bold text-base shadow-lg shadow-pink-600/30 transition">
+            অর্ডার কনফার্ম করুন (<span id="btnPriceText">৳১০০</span>)
+          </button>
+        </form>
+      </div>
+
+      <!-- bKash Payment Card -->
+      <div class="lg:col-span-5 glass-card rounded-2xl p-6 border border-pink-500/30">
+        <div class="flex items-center justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bkash-pink flex items-center justify-center font-bold text-white text-lg shadow">
+              bKash
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-white">বিকাশ পেমেন্ট নির্দেশনা</h4>
+              <p class="text-xs text-pink-400">Send Money / পেমেন্ট করুন</p>
+            </div>
+          </div>
+          <div class="text-right">
+            <span class="text-[11px] text-zinc-400 block">প্রদেয় টাকা</span>
+            <span id="cardPriceDisplay" class="text-2xl font-bold text-pink-400">৳১০০</span>
+          </div>
+        </div>
+
+        <div class="bg-zinc-900/90 border border-pink-500/30 rounded-xl p-4 text-center mb-4">
+          <p class="text-xs text-zinc-400 mb-1">আমাদের অফিসিয়াল বিকাশ নম্বর (Personal)</p>
+          <p id="displayBkashNumber" class="text-xl sm:text-2xl font-bold text-pink-400 tracking-wide select-all">+880 1403-285793</p>
+          <button type="button" onclick="copyBkash()" class="mt-2.5 px-4 py-1.5 rounded-lg bg-pink-600/20 hover:bg-pink-600/35 text-pink-300 text-xs font-semibold transition">
+            📋 নম্বর কপি করুন
+          </button>
+        </div>
+
+        <ol class="text-xs text-zinc-300 space-y-2 list-decimal list-inside bg-white/5 p-4 rounded-xl">
+          <li>আপনার বিকাশ অ্যাপ থেকে <strong>Send Money</strong> অপশনে যান।</li>
+          <li>উপরের নম্বরে নির্বাচিত প্যাকেজের টাকা পাঠান।</li>
+          <li>পেমেন্ট শেষে প্রাপ্ত <strong>Transaction ID (TrxID)</strong> বামপাশের ফর্মে বসান।</li>
+          <li>অর্ডার করার <strong>৪ থেকে ৩৫ মিনিটের মধ্যে</strong> আপনার WhatsApp নম্বরে গান পাঠিয়ে দেওয়া হবে (রাত ১২টার পর অর্ডার করলে সকাল ১০টায় পাবেন)।</li>
+        </ol>
+
+        <div class="mt-4 pt-4 border-t border-white/10 flex items-center justify-between text-xs">
+          <span class="text-zinc-400">সরাসরি সাহায্য বা WhatsApp:</span>
+          <a id="directWaLink" href="https://wa.me/8801403285793" target="_blank" class="px-3 py-1.5 rounded-lg bg-emerald-600/20 text-emerald-300 hover:bg-emerald-600/30 font-semibold">
+            💬 WhatsApp মেসেজ দিন
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-auto border-t border-white/10 bg-zinc-950/90 py-8 px-4 text-center text-xs text-zinc-400">
+    <p class="text-sm font-semibold text-white mb-1">সুরের আড্ডা (Surer Adda)</p>
+    <p class="mb-2">হেল্পলাইন ও WhatsApp: <span id="footerPhone">+880 1403-285793</span></p>
+    <p>সর্বস্বত্ব সংরক্ষিত © ২০২৬ সুরের আড্ডা • বাংলাদেশের বিশ্বস্ত কাস্টম গান স্টুডিও</p>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a id="floatingWaBtn" href="https://wa.me/8801403285793" target="_blank" title="WhatsApp-এ যোগাযোগ করুন" class="fixed bottom-5 right-5 z-40 w-13 h-13 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm shadow-xl flex items-center gap-2 transition">
+    <span>💬</span>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- Admin Login Modal (No PIN Hint Shown) -->
+  <div id="adminLoginModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card w-full max-w-sm rounded-2xl p-6 border border-amber-500/30">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-lg font-bold text-amber-300">🔐 অ্যাডমিন নেটওয়ার্ক</h3>
+        <button onclick="closeAdminLogin()" class="text-zinc-400 hover:text-white text-xl">&times;</button>
+      </div>
+      <p class="text-xs text-zinc-400 mb-4">অ্যাডমিন নেটওয়ার্কে প্রবেশ করতে আপনার নির্ধারিত গোপন পিন দিন।</p>
+      <input type="password" id="adminPinInput" placeholder="গোপন পিন লিখুন" onkeydown="if(event.key==='Enter') verifyAdminPin()" class="w-full px-4 py-2.5 rounded-xl bg-zinc-900 border border-white/15 text-center text-lg tracking-widest mb-3 focus:outline-none focus:border-amber-400" />
+      <p id="pinErrorMsg" class="text-xs text-red-400 mb-3 hidden">ভুল পিন! সঠিক গোপন পিন দিন।</p>
+      <button onclick="verifyAdminPin()" class="w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-black font-bold text-sm transition">
+        প্রবেশ করুন
+      </button>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard Modal -->
+  <div id="adminDashboardModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-md overflow-y-auto p-4">
+    <div class="max-w-4xl mx-auto glass-card rounded-2xl p-5 sm:p-7 border border-amber-500/30 my-6">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10">
+        <div>
+          <h3 class="text-xl font-bold text-amber-300">🎛️ সুরের আড্ডা — অ্যাডমিন নেটওয়ার্ক</h3>
+          <p class="text-xs text-zinc-400">গ্রাহকদের অর্ডার দেখুন, নতুন গান ছাড়ুন এবং নম্বর পরিবর্তন করুন</p>
+        </div>
+        <button onclick="closeAdminDashboard()" class="px-4 py-2 rounded-xl bg-red-600/20 text-red-300 hover:bg-red-600/30 text-xs font-semibold">
+          লগআউট ও বন্ধ করুন
+        </button>
+      </div>
+
+      <!-- Admin Tabs -->
+      <div class="flex flex-wrap gap-2 my-5">
+        <button onclick="switchAdminTab('orders')" id="tabBtnOrders" class="px-4 py-2 rounded-xl bg-amber-500 text-black font-bold text-xs sm:text-sm">
+          📦 গ্রাহকদের অর্ডারসমূহ (<span id="orderCountBadge">0</span>)
+        </button>
+        <button onclick="switchAdminTab('upload')" id="tabBtnUpload" class="px-4 py-2 rounded-xl bg-white/10 text-zinc-200 font-semibold text-xs sm:text-sm">
+          🎵 নতুন গান রিলিজ করুন
+        </button>
+        <button onclick="switchAdminTab('settings')" id="tabBtnSettings" class="px-4 py-2 rounded-xl bg-white/10 text-zinc-200 font-semibold text-xs sm:text-sm">
+          ⚙️ বিকাশ, WhatsApp ও পিন সেটিংস
+        </button>
+      </div>
+
+      <!-- Tab 1: Customer Orders -->
+      <div id="adminTabOrders" class="space-y-3">
+        <div id="adminOrdersList" class="space-y-3"></div>
+      </div>
+
+      <!-- Tab 2: Upload New Song -->
+      <div id="adminTabUpload" class="hidden space-y-4">
+        <form onsubmit="addNewSong(event)" class="space-y-4 bg-zinc-900/70 p-5 rounded-xl border border-white/10">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">গানের শিরোনাম *</label>
+              <input type="text" id="newSongTitle" required placeholder="যেমন: ভালোবাসার প্রথম চিঠি" class="w-full px-3.5 py-2 rounded-xl bg-zinc-950 border border-white/10 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">শিল্পীর নাম *</label>
+              <input type="text" id="newSongArtist" required placeholder="যেমন: সুরের আড্ডা স্টুডিও" class="w-full px-3.5 py-2 rounded-xl bg-zinc-950 border border-white/10 text-sm" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">ক্যাটাগরি *</label>
+              <select id="newSongCategory" class="w-full px-3.5 py-2 rounded-xl bg-zinc-950 border border-white/10 text-sm">
+                <option value="সাধারণ গান">সাধারণ গান (৳১০০)</option>
+                <option value="রোমান্টিক গান">রোমান্টিক গান (৳১৫০)</option>
+                <option value="জন্মদিনের গান">জন্মদিনের গান (৳২০০)</option>
+                <option value="সিঙ্গেল প্রেমের গান ও অন্যান্য">সিঙ্গেল প্রেমের গান ও অন্যান্য (৳২৩০)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">অডিও ফাইল আপলোড করুন (MP3/WAV)</label>
+              <input type="file" id="newSongFile" accept="audio/*" class="w-full px-3 py-1.5 rounded-xl bg-zinc-950 border border-white/10 text-xs text-zinc-300" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs text-zinc-300 mb-1">অথবা সরাসরি অডিও লিংক দিন (URL)</label>
+            <input type="url" id="newSongUrl" placeholder="https://example.com/song.mp3" class="w-full px-3.5 py-2 rounded-xl bg-zinc-950 border border-white/10 text-sm" />
+          </div>
+
+          <button type="submit" class="px-6 py-2.5 rounded-xl bg-pink-600 hover:bg-pink-700 text-white font-bold text-sm">
+            🚀 ওয়েবসাইটে গানটি রিলিজ করুন
+          </button>
+        </form>
+      </div>
+
+      <!-- Tab 3: Settings -->
+      <div id="adminTabSettings" class="hidden space-y-4">
+        <div class="bg-zinc-900/70 p-5 rounded-xl border border-white/10 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">বিকাশ নম্বর</label>
+              <input type="text" id="setBkashNum" class="w-full px-3.5 py-2 rounded-xl bg-zinc-950 border border-white/10 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1">WhatsApp নম্বর (880 সহ)</label>
+              <input type="text" id="setWaNum" class="w-full px-3.5 py-2 rounded-xl bg-zinc-950 border border-white/10 text-sm" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs text-zinc-300 mb-1">নতুন অ্যাডমিন পিন (পরিবর্তন করতে চাইলে লিখুন)</label>
+            <input type="password" id="setNewPin" placeholder="নতুন পিন লিখুন" class="w-full px-3.5 py-2 rounded-xl bg-zinc-950 border border-white/10 text-sm" />
+          </div>
+          <button onclick="saveAdminSettings()" class="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm">
+            ✅ সেটিংস সেভ করুন
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Order Success Modal -->
+  <div id="orderSuccessModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card max-w-md w-full rounded-2xl p-6 text-center border border-emerald-500/40">
+      <div class="w-14 h-14 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-3xl mx-auto mb-3">
+        ✓
+      </div>
+      <h4 class="text-xl font-bold text-white mb-2">অর্ডার সফলভাবে গৃহীত হয়েছে!</h4>
+      <p class="text-xs sm:text-sm text-zinc-300 mb-4">
+        ধন্যবাদ! আপনার অর্ডার ও বিকাশ TrxID অ্যাডমিন নেটওয়ার্কে জমা হয়েছে। <strong>৪ থেকে ৩৫ মিনিটের মধ্যে</strong> আপনার WhatsApp নম্বরে গানটি পৌঁছে যাবে (রাত ১২টার পর অর্ডার করলে সকাল ১০টায় পাবেন)।
+      </p>
+      <div class="flex flex-col sm:flex-row gap-2 justify-center">
+        <a id="confirmWaRedirect" href="#" target="_blank" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">
+          📲 WhatsApp-এ অর্ডার রসিদ পাঠান
+        </a>
+        <button onclick="document.getElementById('orderSuccessModal').classList.add('hidden')" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold">
+          বন্ধ করুন
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const defaultSongs = [
+      {
+        id: 1,
+        title: "তুমি আমার প্রথম সকাল",
+        artist: "সুরের আড্ডা স্টুডিও",
+        category: "রোমান্টিক গান",
+        audioUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+      },
+      {
+        id: 2,
+        title: "শুভ জন্মদিন প্রিয়জন",
+        artist: "সুরের আড্ডা স্টুডিও",
+        category: "জন্মদিনের গান",
+        audioUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+      },
+      {
+        id: 3,
+        title: "একাকী পথচলা",
+        artist: "সুরের আড্ডা স্টুডিও",
+        category: "সিঙ্গেল প্রেমের গান ও অন্যান্য",
+        audioUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+      }
+    ];
+
+    let appSettings = JSON.parse(localStorage.getItem('surerAddaSettings')) || {
+      bkashDisplay: "+880 1403-285793",
+      waClean: "8801403285793",
+      adminPin: "1234"
+    };
+
+    let songs = JSON.parse(localStorage.getItem('surerAddaSongs')) || defaultSongs;
+    let orders = JSON.parse(localStorage.getItem('surerAddaOrders')) || [];
+
+    function applySettingsToUI() {
+      document.getElementById('displayBkashNumber').textContent = appSettings.bkashDisplay;
+      document.getElementById('footerPhone').textContent = appSettings.bkashDisplay;
+      const waUrl = `https://wa.me/${appSettings.waClean}`;
+      document.getElementById('directWaLink').href = waUrl;
+      document.getElementById('floatingWaBtn').href = waUrl;
+    }
+
+    function renderSongs(filter = 'all') {
+      const container = document.getElementById('songsList');
+      const filtered = filter === 'all' ? songs : songs.filter(s => s.category === filter);
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<p class="text-zinc-400 text-sm col-span-full text-center py-8">এই ক্যাটাগরিতে এখনো কোনো গান নেই।</p>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(song => `
+        <div class="glass-card p-4 rounded-2xl border border-white/10 flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-pink-500/20 text-pink-300">${song.category}</span>
+            <h4 class="text-base font-bold text-white mt-2">${song.title}</h4>
+            <p class="text-xs text-zinc-400 mb-3">শিল্পী: ${song.artist}</p>
+          </div>
+          <audio controls class="w-full h-9 rounded-lg">
+            <source src="${song.audioUrl}" type="audio/mpeg" />
+          </audio>
+        </div>
+      `).join('');
+    }
+
+    function filterSongs(cat) {
+      renderSongs(cat);
+    }
+
+    function selectPackage(categoryName, price) {
+      const select = document.getElementById('songCategory');
+      select.value = categoryName;
+      updatePriceDisplay();
+      document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function updatePriceDisplay() {
+      const select = document.getElementById('songCategory');
+      const price = select.options[select.selectedIndex].getAttribute('data-price');
+      const bnDigits = { '0':'০','1':'১','2':'২','3':'৩','4':'৪','5':'৫','6':'৬','7':'৭','8':'৮','9':'৯' };
+      const bnPrice = '৳' + price.toString().replace(/\d/g, d => bnDigits[d]);
+      document.getElementById('btnPriceText').textContent = bnPrice;
+      document.getElementById('cardPriceDisplay').textContent = bnPrice;
+    }
+
+    function copyBkash() {
+      const rawNum = appSettings.bkashDisplay.replace(/[^0-9]/g, '').replace(/^88/, '');
+      navigator.clipboard.writeText(rawNum);
+      alert("বিকাশ নম্বর কপি হয়েছে: " + rawNum);
+    }
+
+    function submitOrder(e) {
+      e.preventDefault();
+      const select = document.getElementById('songCategory');
+      const price = select.options[select.selectedIndex].getAttribute('data-price');
+
+      const newOrder = {
+        id: 'SA-' + Math.floor(100000 + Math.random() * 900000),
+        name: document.getElementById('custName').value.trim(),
+        whatsapp: document.getElementById('custWhatsapp').value.trim(),
+        category: select.value,
+        price: price,
+        voice: document.getElementById('voiceType').value,
+        details: document.getElementById('songDetails').value.trim(),
+        senderBkash: document.getElementById('senderBkash').value.trim(),
+        trxId: document.getElementById('bkashTrx').value.trim().toUpperCase(),
+        time: new Date().toLocaleString('bn-BD'),
+        status: 'অপেক্ষমান (Pending)'
+      };
+
+      orders.unshift(newOrder);
+      localStorage.setItem('surerAddaOrders', JSON.stringify(orders));
+
+      const msg = encodeURIComponent(
+        `আসসালামু আলাইকুম সুরের আড্ডা,\nআমি একটি কাস্টম গান অর্ডার করেছি:\nঅর্ডার আইডি: ${newOrder.id}\nনাম: ${newOrder.name}\nগানের ধরন: ${newOrder.category} (৳${newOrder.price})\nকণ্ঠ: ${newOrder.voice}\nবিকাশ TrxID: ${newOrder.trxId}\nবিস্তারিত: ${newOrder.details}`
+      );
+      document.getElementById('confirmWaRedirect').href = `https://wa.me/${appSettings.waClean}?text=${msg}`;
+
+      e.target.reset();
+      updatePriceDisplay();
+      document.getElementById('orderSuccessModal').classList.remove('hidden');
+    }
+
+    function openAdminLogin() {
+      document.getElementById('pinErrorMsg').classList.add('hidden');
+      document.getElementById('adminPinInput').value = '';
+      document.getElementById('adminLoginModal').classList.remove('hidden');
+      setTimeout(() => document.getElementById('adminPinInput').focus(), 100);
+    }
+
+    function closeAdminLogin() {
+      document.getElementById('adminLoginModal').classList.add('hidden');
+    }
+
+    function verifyAdminPin() {
+      const entered = document.getElementById('adminPinInput').value.trim();
+      if (entered === appSettings.adminPin) {
+        closeAdminLogin();
+        openAdminDashboard();
+      } else {
+        document.getElementById('pinErrorMsg').classList.remove('hidden');
+      }
+    }
+
+    function openAdminDashboard() {
+      document.getElementById('setBkashNum').value = appSettings.bkashDisplay;
+      document.getElementById('setWaNum').value = appSettings.waClean;
+      renderAdminOrders();
+      document.getElementById('adminDashboardModal').classList.remove('hidden');
+    }
+
+    function closeAdminDashboard() {
+      document.getElementById('adminDashboardModal').classList.add('hidden');
+    }
+
+    function switchAdminTab(tab) {
+      document.getElementById('adminTabOrders').classList.toggle('hidden', tab !== 'orders');
+      document.getElementById('adminTabUpload').classList.toggle('hidden', tab !== 'upload');
+      document.getElementById('adminTabSettings').classList.toggle('hidden', tab !== 'settings');
+
+      ['Orders', 'Upload', 'Settings'].forEach(name => {
+        const btn = document.getElementById('tabBtn' + name);
+        if (name.toLowerCase() === tab) {
+          btn.className = "px-4 py-2 rounded-xl bg-amber-500 text-black font-bold text-xs sm:text-sm";
+        } else {
+          btn.className = "px-4 py-2 rounded-xl bg-white/10 text-zinc-200 font-semibold text-xs sm:text-sm";
+        }
+      });
+    }
+
+    function renderAdminOrders() {
+      document.getElementById('orderCountBadge').textContent = orders.length;
+      const list = document.getElementById('adminOrdersList');
+
+      if (orders.length === 0) {
+        list.innerHTML = `<div class="text-center py-10 text-zinc-400 text-sm bg-zinc-900/50 rounded-xl">এখনো কোনো গ্রাহকের অর্ডার আসেনি।</div>`;
+        return;
+      }
+
+      list.innerHTML = orders.map((o, idx) => {
+        const cleanCustWa = o.whatsapp.replace(/[^0-9]/g, '').replace(/^0/, '880');
+        const replyMsg = encodeURIComponent(`হ্যালো ${o.name}, সুরের আড্ডা থেকে আপনার "${o.category}" (অর্ডার: ${o.id}) তৈরি হয়ে গেছে! নিচে আপনার গানটি পাঠানো হলো:`);
+        return `
+          <div class="bg-zinc-900/80 p-4 rounded-xl border border-white/10 flex flex-col sm:flex-row justify-between gap-4">
+            <div class="space-y-1 text-xs sm:text-sm">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="font-bold text-amber-300">${o.id}</span>
+                <span class="px-2 py-0.5 rounded bg-pink-600/20 text-pink-300 text-xs">${o.category} (৳${o.price})</span>
+                <span class="text-zinc-400 text-xs">${o.time}</span>
+              </div>
+              <p><strong>গ্রাহক:</strong> ${o.name} | <strong>WhatsApp:</strong> ${o.whatsapp}</p>
+              <p><strong>বিকাশ নম্বর:</strong> ${o.senderBkash} | <strong>TrxID:</strong> <span class="text-emerald-400 font-mono font-bold">${o.trxId}</span></p>
+              <p><strong>কণ্ঠ:</strong> ${o.voice}</p>
+              <p class="text-zinc-300 bg-black/40 p-2 rounded-lg mt-1"><strong>গানের কথা/গল্প:</strong> ${o.details}</p>
+            </div>
+            <div class="flex sm:flex-col justify-end gap-2 shrink-0">
+              <a href="https://wa.me/${cleanCustWa}?text=${replyMsg}" target="_blank" class="px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold text-center">
+                📲 WhatsApp-এ গান পাঠান
+              </a>
+              <button onclick="deleteOrder(${idx})" class="px-3.5 py-2 rounded-lg bg-red-600/20 hover:bg-red-600/35 text-red-300 text-xs font-semibold">
+                মুছে ফেলুন
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function deleteOrder(index) {
+      if (confirm("আপনি কি এই অর্ডারটি তালিকা থেকে মুছে ফেলতে চান?")) {
+        orders.splice(index, 1);
+        localStorage.setItem('surerAddaOrders', JSON.stringify(orders));
+        renderAdminOrders();
+      }
+    }
+
+    function addNewSong(e) {
+      e.preventDefault();
+      const title = document.getElementById('newSongTitle').value.trim();
+      const artist = document.getElementById('newSongArtist').value.trim();
+      const category = document.getElementById('newSongCategory').value;
+      const fileInput = document.getElementById('newSongFile');
+      const urlInput = document.getElementById('newSongUrl').value.trim();
+
+      if (fileInput.files && fileInput.files[0]) {
+        const reader = new FileReader();
+        reader.onload = function(ev) {
+          saveSongItem(title, artist, category, ev.target.result);
+          e.target.reset();
+        };
+        reader.readAsDataURL(fileInput.files[0]);
+      } else if (urlInput) {
+        saveSongItem(title, artist, category, urlInput);
+        e.target.reset();
+      } else {
+        alert("অনুগ্রহ করে একটি অডিও ফাইল আপলোড করুন অথবা অডিও লিংক দিন।");
+      }
+    }
+
+    function saveSongItem(title, artist, category, audioUrl) {
+      songs.unshift({
+        id: Date.now(),
+        title,
+        artist,
+        category,
+        audioUrl
+      });
+      localStorage.setItem('surerAddaSongs', JSON.stringify(songs));
+      renderSongs();
+      alert("নতুন গান সফলভাবে ওয়েবসাইটে রিলিজ হয়েছে!");
+    }
+
+    function saveAdminSettings() {
+      const bkash = document.getElementById('setBkashNum').value.trim();
+      const wa = document.getElementById('setWaNum').value.trim();
+      const newPin = document.getElementById('setNewPin').value.trim();
+
+      if (bkash) appSettings.bkashDisplay = bkash;
+      if (wa) appSettings.waClean = wa;
+      if (newPin) appSettings.adminPin = newPin;
+
+      localStorage.setItem('surerAddaSettings', JSON.stringify(appSettings));
+      applySettingsToUI();
+      document.getElementById('setNewPin').value = '';
+      alert("সেটিংস সফলভাবে আপডেট হয়েছে!");
+    }
+
+    applySettingsToUI();
+    renderSongs();
+  </script>
+</body>
+</html>
